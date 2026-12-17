@@ -1,6 +1,9 @@
 /* -------------------------- psimage.h ------------------------- */
 /* (C) Thomas Merz 1994-2002 */
 
+#ifndef PSIMAGE_H
+#define PSIMAGE_H
+
 #ifndef TRUE
 #define TRUE  1
 #endif
@@ -41,3 +44,4 @@ BOOL	AnalyzeJPEG(imagedata * image);
 int	ASCII85Encode(FILE *in, FILE *out);
 void	ASCIIHexEncode(FILE *in, FILE *out);
 
+#endif /* PSIMAGE_H */
